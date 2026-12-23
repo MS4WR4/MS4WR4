@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-labelledby="title">
+  <title id="title">Yassine Msaoura — MS4WR4. Digital forensics and threat intelligence.</title>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 40V0H40" stroke="#252525" fill="none"/>
+    </pattern>
+    <radialGradient id="glow" cx="83%" cy="50%" r="29%" gradientTransform="translate(0 -1) scale(1 3)">
+      <stop stop-color="#510b0e"/>
+      <stop offset="1" stop-color="#090909"/>
+    </radialGradient>
+    <linearGradient id="scan">
+      <stop stop-color="#ff3030" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ff8585"/>
+      <stop offset="1" stop-color="#ff3030" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ridges" x2="0" y2="1">
+      <stop stop-color="#ff7777"/>
+      <stop offset=".5" stop-color="#ff3434"/>
+      <stop offset="1" stop-color="#b3181e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="220" rx="12" fill="url(#glow)"/>
+  <rect width="1000" height="220" rx="12" fill="url(#grid)"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-weight="bold">
+    <text x="49" y="59" font-size="25" fill="#ff3939" letter-spacing="2">MS4WR4_</text>
+    <text x="46" y="133" font-family="Arial, Helvetica, sans-serif" font-size="67" letter-spacing="-2" fill="#f2f2f2">Yassine Msaoura</text>
+    <text x="50" y="177" font-size="22" fill="#c8c8c8"><tspan fill="#ff3939">&gt; </tspan>digital forensics · threat intelligence</text>
+  </g>
+  <path d="M660 40h10m-5-5v10m-10 135h10m-5-5v10m278-70h10m-5-5v10" stroke="#a22225" stroke-width="2"/>
+  <path d="M751 49V31h19m122 0h19v18m0 122v18h-19m-122 0h-19v-18" fill="none" stroke="#ff3030" stroke-width="3"/>
+  <g transform="translate(830 109) rotate(17)" fill="none" stroke="url(#ridges)" stroke-width="3.5" stroke-linecap="round">
+    <path d="M-41-48C-22-69 18-72 42-48M-60-9c1-11 6-22 12-30M-57 2c2 12-2 21-5 26
+      M-50 39c10-24-2-40 6-62 9-25 36-37 61-29 23 7 38 29 35 58
+      M-38 48c5-12 6-24 5-36M-34 0c-3-26 12-43 35-43 23 0 39 18 39 40 0 14 7 19 16 19
+      M-27 56c9-20 3-45 4-61 2-18 18-31 35-25 12 4 17 15 17 30 0 16 12 27 25 27
+      M-15 61c6-14 5-28 4-41M-12 8c-1-14-1-28 12-28 12 0 17 8 17 22 0 18 15 34 32 36
+      M-2 65C8 43-1 17-1-2c0-10 7-10 7 1 0 22 12 41 34 49
+      M11 64c3-10 4-12 3-20 6 6 12 10 17 12"/>
+  </g>
+  <path d="M718 105h226" stroke="url(#scan)" opacity=".2" stroke-width="9"/>
+  <path d="M718 105h226" stroke="url(#scan)" stroke-width="2"/>
+</svg>
