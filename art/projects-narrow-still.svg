@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="58" viewBox="0 0 380 58" font-family="Arial, Helvetica, sans-serif">
+  <title>Selected projects</title>
+
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#ffffff" stroke-opacity=".043" fill="none"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#73151b" stop-opacity=".53"/><stop offset="1" stop-color="#2d080a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade"><stop stop-color="#ff383b" stop-opacity="0"/><stop offset=".5" stop-color="#ffd3bb"/><stop offset="1" stop-color="#ff383b" stop-opacity="0"/></linearGradient>
+    <clipPath id="bounds"><rect x="0" y="0" width="380" height="58" rx="11" fill="white"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect x="0" y="0" width="380" height="58" rx="0" fill="#0c0b0c"/><circle cx="331" cy="29" r="238" fill="url(#glow)"/><rect x="0" y="0" width="380" height="58" rx="0" fill="url(#grid)"/>
+    <g transform="translate(31 34) scale(0.84)"><path d="M-16-9V10H16V-6H0L-4-11H-16Z" fill="none" stroke="#ff7778" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><g><path d="M-11 4H11" fill="none" stroke="#ff4447" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g></g><text x="57" y="41" font-size="21" font-weight="700" fill="#faf8f8" text-anchor="start">Selected projects</text><g transform="translate(300 29) scale(1)"><g><path d="M0 6l4-12" fill="none" stroke="#ff4447" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><g><path d="M7 6l4-12" fill="none" stroke="#ff4447" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><g><path d="M14 6l4-12" fill="none" stroke="#ff4447" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><g><path d="M21 6l4-12" fill="none" stroke="#ff4447" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><g><path d="M28 6l4-12" fill="none" stroke="#ff4447" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><g><path d="M35 6l4-12" fill="none" stroke="#ff4447" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><g><path d="M42 6l4-12" fill="none" stroke="#ff4447" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g><g><path d="M49 6l4-12" fill="none" stroke="#ff4447" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+    <rect x=".5" y=".5" width="379" height="57" rx="11" stroke="#54252a" stroke-opacity=".86" fill="none"/>
+  </g>
+</svg>

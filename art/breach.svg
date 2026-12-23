@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="150" viewBox="0 0 670 150" font-family="Arial, Helvetica, sans-serif">
+  <title>The Museum Breach · View source on GitHub</title>
+  <style>@media(prefers-reduced-motion:no-preference){.rise{animation:rise .8s ease-out both}@keyframes rise{from{opacity:.92;transform:translateY(5px)}}
+.lift{animation:lift 4.6s ease-in-out infinite}@keyframes lift{62%,91%{transform:translate(0,0)}76%{transform:translate(3px,-3px)}}
+.orbit{animation:orbit 6s linear infinite}@keyframes orbit{to{transform:rotate(-360deg)}}
+.scan{animation:scan 3.6s ease-in-out infinite alternate}@keyframes scan{from{transform:translateY(-37px)}to{transform:translateY(37px)}}
+}</style>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#ffffff" stroke-opacity=".043" fill="none"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#73151b" stop-opacity=".53"/><stop offset="1" stop-color="#2d080a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade"><stop stop-color="#ff383b" stop-opacity="0"/><stop offset=".5" stop-color="#ffd3bb"/><stop offset="1" stop-color="#ff383b" stop-opacity="0"/></linearGradient>
+    <clipPath id="bounds"><rect x="0" y="0" width="670" height="150" rx="11" fill="white"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect x="0" y="0" width="670" height="150" rx="0" fill="#0c0b0c"/><circle cx="67" cy="75" r="238" fill="url(#glow)"/><rect x="0" y="0" width="670" height="150" rx="0" fill="url(#grid)"/>
+    <g transform="translate(77 74) scale(1)"><rect x="-37" y="-33" width="74" height="68" rx="5" fill="#180d10"/><path d="M-36 34V-32H36V34ZM-41 39H41M-47 44H47" fill="none" stroke="#9e3a43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="0" cy="0" r="27" stroke="#ff7778" stroke-width="2" fill="none" /><circle cx="0" cy="0" r="24" stroke="#943238" stroke-width="1" fill="none" /><g class="orbit" style="animation-delay:0s"><circle cx="0" cy="0" r="20" stroke="#ff4447" stroke-width="3" fill="none" stroke-dasharray="8 7.7"/></g><path d="M-6-2V-6A6 6 0 0 1 6-6V-2" fill="none" stroke="#faf8f8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><rect x="-10" y="-2" width="20" height="14" rx="3" fill="#ff4447"/><circle cx="0" cy="4" r="2" fill="#faf8f8"/><rect x="-44" y="-26" width="6" height="12" rx="1" fill="#ce4a4d"/><rect x="38" y="-26" width="6" height="12" rx="1" fill="#ce4a4d"/><rect x="-44" y="14" width="6" height="12" rx="1" fill="#ce4a4d"/><rect x="38" y="14" width="6" height="12" rx="1" fill="#ce4a4d"/><g class="scan" style="animation-delay:0s"><rect opacity=".18" x="-55" y="-5" width="110" height="10" rx="0" fill="url(#fade)"/><rect x="-55" y="-1" width="110" height="2" rx="0" fill="url(#fade)"/></g></g><g class="rise" style="animation-delay:0s"><text x="154" y="42" font-size="24" font-weight="700" fill="#faf8f8" text-anchor="start">The Museum Breach</text><text x="154" y="69" font-size="14" font-weight="700" fill="#ff7778" text-anchor="start" font-family="Consolas, Courier New, monospace">Nuit de l’Info · Source</text><text x="154" y="101" font-size="17" font-weight="400" fill="#c5bec1" text-anchor="start">Our Nuit de l’Info team built a 3D escape game. Follow</text><text x="154" y="124" font-size="17" font-weight="400" fill="#c5bec1" text-anchor="start">clues in network traffic, logs, malware and memory.</text></g><g transform="translate(638 38) scale(0.9)"><g class="lift" style="animation-delay:0s"><path d="M-6 6 6-6M-5-6H6V5" fill="none" stroke="#ff4447" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+    <rect x=".5" y=".5" width="669" height="149" rx="11" stroke="#54252a" stroke-opacity=".86" fill="none"/>
+  </g>
+</svg>

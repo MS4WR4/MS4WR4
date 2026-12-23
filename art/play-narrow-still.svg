@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="73" height="153" viewBox="0 0 73 153" font-family="Arial, Helvetica, sans-serif">
+  <title>Play The Museum Breach</title>
+
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#ffffff" stroke-opacity=".043" fill="none"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#73151b" stop-opacity=".53"/><stop offset="1" stop-color="#2d080a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade"><stop stop-color="#ff383b" stop-opacity="0"/><stop offset=".5" stop-color="#ffd3bb"/><stop offset="1" stop-color="#ff383b" stop-opacity="0"/></linearGradient>
+    <clipPath id="bounds"><rect x="0" y="0" width="73" height="153" rx="11" fill="white"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect x="0" y="0" width="73" height="153" rx="0" fill="#0c0b0c"/><circle cx="37" cy="76.5" r="62.05" fill="url(#glow)"/><rect x="0" y="0" width="73" height="153" rx="0" fill="url(#grid)"/>
+    <g transform="translate(36.5 62) scale(1)"><g><circle cx="0" cy="0" r="22" stroke="#ff4447" stroke-width="1.4" fill="none" /></g><circle cx="0" cy="0" r="21" stroke="#ff7778" stroke-width="2" fill="none" /><path d="M-6-10 10 0-6 10Z" fill="#ff5658"/></g><text x="36.5" y="113" font-size="14" font-weight="700" fill="#faf8f8" text-anchor="middle" font-family="Consolas, Courier New, monospace">PLAY</text>
+    <rect x=".5" y=".5" width="72" height="152" rx="11" stroke="#54252a" stroke-opacity=".86" fill="none"/>
+  </g>
+</svg>

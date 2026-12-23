@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="56" viewBox="0 0 100 56" font-family="Arial, Helvetica, sans-serif">
+  <title>LinkedIn</title>
+
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#ffffff" stroke-opacity=".043" fill="none"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#73151b" stop-opacity=".53"/><stop offset="1" stop-color="#2d080a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade"><stop stop-color="#ff383b" stop-opacity="0"/><stop offset=".5" stop-color="#ffd3bb"/><stop offset="1" stop-color="#ff383b" stop-opacity="0"/></linearGradient>
+    <clipPath id="bounds"><rect x="0" y="0" width="100" height="56" rx="11" fill="white"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect x="0" y="0" width="100" height="56" rx="0" fill="#0c0b0c"/><circle cx="22" cy="28" r="85" fill="url(#glow)"/><rect x="0" y="0" width="100" height="56" rx="0" fill="url(#grid)"/>
+    <g transform="translate(50 17) scale(0.74)"><g><path d="M-11-11H11V11H-11ZM-6-6v1M-6-1v7M-1-1v7M-1 2C-1-3 6-3 6 2V6" fill="none" stroke="#ff7778" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g></g><text x="50" y="45" font-size="13.5" font-weight="700" fill="#faf8f8" text-anchor="middle">LinkedIn</text><g><rect x="0" y="53" width="100" height="2" rx="0" fill="url(#fade)"/></g>
+    <rect x=".5" y=".5" width="99" height="55" rx="11" stroke="#54252a" stroke-opacity=".86" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="138" viewBox="0 0 380 138" font-family="Arial, Helvetica, sans-serif">
+  <title>Open to internships and CTF collaborations · Email Yassine</title>
+
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#ffffff" stroke-opacity=".043" fill="none"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#73151b" stop-opacity=".53"/><stop offset="1" stop-color="#2d080a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fade"><stop stop-color="#ff383b" stop-opacity="0"/><stop offset=".5" stop-color="#ffd3bb"/><stop offset="1" stop-color="#ff383b" stop-opacity="0"/></linearGradient>
+    <clipPath id="bounds"><rect x="0" y="0" width="380" height="138" rx="11" fill="white"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect x="0" y="0" width="380" height="138" rx="0" fill="#0c0b0c"/><circle cx="331" cy="69" r="238" fill="url(#glow)"/><rect x="0" y="0" width="380" height="138" rx="0" fill="url(#grid)"/>
+    <g transform="translate(26 30) scale(1)"><circle cx="0" cy="0" r="5" fill="#5cde99"/><g><circle cx="0" cy="0" r="9" stroke="#5cde99" stroke-width="1" fill="none" /></g></g><text x="43" y="35" font-size="14" font-weight="700" fill="#77e6ab" text-anchor="start" font-family="Consolas, Courier New, monospace">OPEN TO INTERNSHIPS</text><text x="20" y="72" font-size="22" font-weight="700" fill="#faf8f8" text-anchor="start">Let’s build the next CTF.</text><text x="20" y="111" font-size="16" font-weight="700" fill="#ff7778" text-anchor="start" font-family="Consolas, Courier New, monospace">yassinemsawra30@gmail.com</text><g transform="translate(333 66) scale(0.72)"><g><path d="M-28-2 25-24 8 27-3 6-28-2ZM-3 6 25-24M-3 6-8 21 3 17" fill="none" stroke="#ff7778" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+    <rect x=".5" y=".5" width="379" height="137" rx="11" stroke="#54252a" stroke-opacity=".86" fill="none"/>
+  </g>
+</svg>
