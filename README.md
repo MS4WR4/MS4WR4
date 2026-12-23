@@ -1,4 +1,7 @@
-![Yassine Msaoura (MS4WR4) · Digital forensics and threat intelligence](./header.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./header.svg">
+  <img src="./terminal.svg" alt="Yassine Msaoura (MS4WR4) · Digital forensics and threat intelligence" width="1000">
+</picture>
 
 I’m **Yassine Msaoura**, a computer engineering student focused on cybersecurity at École Polytechnique de Sousse, Tunisia. I’m the **Tech Leader at Securinets EPS** and compete in CTFs with **0TR4C3**.
 
@@ -25,7 +28,10 @@ At **Securinets CTF Friendly 2026**, our team solved all 187 challenges. I contr
 - **[2046 — L’Atlas des possibles](https://github.com/MS4WR4/nuit)** — An interactive museum with a 3D observatory and a timeline spanning 2006 to 2046.
 - **[MUSE AI](https://github.com/MS4WR4/-Frugal-AI-Challenge-2026)** — An offline React guide that helps visitors search and explore exhibits in Arabic, French, and English.
 
----
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./divider.svg">
+  <img src="./signal.svg" alt="" width="1000">
+</picture>
 
 **[Certified Cloud Security Fundamentals](https://ms4wr4.github.io/#education)** · CyberWarfare Labs<br>
 **[Hacker rank](https://profile.hackthebox.com/profile/019d89ac-f08b-728e-8f57-9774a509e934)** · Hack The Box

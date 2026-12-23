@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-labelledby="title">
+  <title id="title">Yassine Msaoura — MS4WR4. Digital forensics and threat intelligence.</title>
+  <style>
+    /* The complete first line and a stationary scan are the default frame. */
+    @media (prefers-reduced-motion: no-preference) {
+      .sweep { animation: scan 4.8s ease-in-out infinite alternate; }
+      .stream { animation: fall 7s linear infinite; }
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      .edge { animation: type 16s linear infinite; }
+      .lines { animation: change 16s steps(1) infinite; }
+    }
+    @keyframes scan {
+      0%, 5% { transform: translateY(-68px); }
+      95%, 100% { transform: translateY(76px); }
+    }
+    @keyframes fall {
+      from { transform: translateY(-160px); }
+      to { transform: translateY(224px); }
+    }
+    @keyframes blink { 55% { opacity: 0; } }
+
+    /* Each character occupies 13 units. The clip edge and cursor move together. */
+    @keyframes type {
+      0%, 19%  { transform: translateX(507px); animation-timing-function: steps(39); }
+      25%, 26% { transform: translateX(0); animation-timing-function: steps(28); }
+      36%, 51% { transform: translateX(364px); animation-timing-function: steps(28); }
+      56%, 57% { transform: translateX(0); animation-timing-function: steps(28); }
+      67%, 82% { transform: translateX(364px); animation-timing-function: steps(28); }
+      87%, 88% { transform: translateX(0); animation-timing-function: steps(39); }
+      100% { transform: translateX(507px); }
+    }
+    @keyframes change {
+      0%, 87.5% { transform: translateY(0); }
+      25.5% { transform: translateY(-40px); }
+      56.5% { transform: translateY(-80px); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="trail" x2="0" y2="1">
+      <stop stop-color="#ff3030" stop-opacity="0"/>
+      <stop offset=".8" stop-color="#ff3030" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ff7777"/>
+    </linearGradient>
+    <clipPath id="readout">
+      <rect class="edge" x="-520" y="-23" width="520" height="30" transform="translate(507 0)"/>
+    </clipPath>
+    <clipPath id="lit">
+      <rect class="sweep" x="748" y="95" width="166" height="20"/>
+    </clipPath>
+    <text id="stream-a" y="0 16 32 48 64 80 96 112 128 144" x="0 0 0 0 0 0 0 0 0 0">0101101001</text>
+    <text id="stream-b" y="0 16 32 48 64 80 96 112 128 144" x="0 0 0 0 0 0 0 0 0 0">1010010110</text>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 40V0H40" stroke="#252525" fill="none"/>
+    </pattern>
+    <radialGradient id="glow" cx="83%" cy="50%" r="29%" gradientTransform="translate(0 -1) scale(1 3)">
+      <stop stop-color="#510b0e"/>
+      <stop offset="1" stop-color="#090909"/>
+    </radialGradient>
+    <linearGradient id="scan" gradientUnits="userSpaceOnUse" x1="718" x2="944">
+      <stop stop-color="#ff3030" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ff8585"/>
+      <stop offset="1" stop-color="#ff3030" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ridges" x2="0" y2="1">
+      <stop stop-color="#ff7777"/>
+      <stop offset=".5" stop-color="#ff3434"/>
+      <stop offset="1" stop-color="#b3181e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="220" rx="12" fill="url(#glow)"/>
+  <rect width="1000" height="220" rx="12" fill="url(#grid)"/>
+  <g font-family="monospace" font-size="12" fill="url(#trail)" opacity=".45">
+    <g opacity=".24">
+      <use href="#stream-a" class="stream" x="18" style="animation-delay:-3s"/>
+      <use href="#stream-b" class="stream" x="227" style="animation-duration:9s;animation-delay:-7s"/>
+      <use href="#stream-a" class="stream" x="398" style="animation-delay:-1s"/>
+      <use href="#stream-b" class="stream" x="492" style="animation-duration:10s;animation-delay:-6s"/>
+    </g>
+    <use href="#stream-a" class="stream" x="594" style="animation-delay:-5s"/>
+    <use href="#stream-b" class="stream" x="622" style="animation-duration:8s;animation-delay:-2s"/>
+    <use href="#stream-a" class="stream" x="684" style="animation-duration:5s;animation-delay:-3s"/>
+    <use href="#stream-b" class="stream" x="710" style="animation-delay:-1s"/>
+    <use href="#stream-a" class="stream" x="727" style="animation-duration:9s;animation-delay:-7s"/>
+    <use href="#stream-b" class="stream" x="932" style="animation-delay:-4s"/>
+    <use href="#stream-a" class="stream" x="958" style="animation-duration:6s;animation-delay:-1s"/>
+    <use href="#stream-b" class="stream" x="980" style="animation-duration:8s;animation-delay:-5s"/>
+  </g>
+  <g font-family="Consolas, 'Courier New', monospace" font-weight="bold">
+    <text x="49" y="59" font-size="25" fill="#ff3939" letter-spacing="2">MS4WR4_</text>
+    <text x="46" y="133" font-family="Arial, Helvetica, sans-serif" font-size="67" letter-spacing="-2" fill="#f2f2f2">Yassine Msaoura</text>
+    <text x="50" y="177" font-size="22" fill="#ff3939">&gt;</text>
+    <g transform="translate(76 177)" font-size="22" fill="#d4d4d4">
+      <g clip-path="url(#readout)">
+        <g class="lines">
+          <text y="0" textLength="507" lengthAdjust="spacingAndGlyphs">digital forensics · threat intelligence</text>
+          <text y="40" textLength="364" lengthAdjust="spacingAndGlyphs">tech leader @ Securinets EPS</text>
+          <text y="80" textLength="364" lengthAdjust="spacingAndGlyphs">CTF player &amp; author @ 0TR4C3</text>
+        </g>
+      </g>
+      <g class="edge" transform="translate(507 0)">
+        <rect class="blink" x="3" y="-17" width="10" height="21" fill="#ff3939"/>
+      </g>
+    </g>
+  </g>
+  <path d="M660 40h10m-5-5v10m-10 135h10m-5-5v10m278-70h10m-5-5v10" stroke="#a22225" stroke-width="2"/>
+  <path d="M751 49V31h19m122 0h19v18m0 122v18h-19m-122 0h-19v-18" fill="none" stroke="#ff3030" stroke-width="3"/>
+  <g transform="translate(830 109) rotate(17)" fill="none" stroke="url(#ridges)" stroke-width="3.5" stroke-linecap="round">
+    <path id="print" d="M-41-48C-22-69 18-72 42-48M-60-9c1-11 6-22 12-30M-57 2c2 12-2 21-5 26
+      M-50 39c10-24-2-40 6-62 9-25 36-37 61-29 23 7 38 29 35 58
+      M-38 48c5-12 6-24 5-36M-34 0c-3-26 12-43 35-43 23 0 39 18 39 40 0 14 7 19 16 19
+      M-27 56c9-20 3-45 4-61 2-18 18-31 35-25 12 4 17 15 17 30 0 16 12 27 25 27
+      M-15 61c6-14 5-28 4-41M-12 8c-1-14-1-28 12-28 12 0 17 8 17 22 0 18 15 34 32 36
+      M-2 65C8 43-1 17-1-2c0-10 7-10 7 1 0 22 12 41 34 49
+      M11 64c3-10 4-12 3-20 6 6 12 10 17 12"/>
+  </g>
+  <g clip-path="url(#lit)">
+    <use href="#print" transform="translate(830 109) rotate(17)" fill="none"
+         stroke="#ffab8f" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <g class="sweep" stroke="url(#scan)">
+    <path d="M718 105h226" opacity=".1" stroke-width="22"/>
+    <path d="M718 105h226" opacity=".32" stroke-width="8"/>
+    <path d="M718 105h226" stroke-width="2"/>
+    <path d="M748 105h10m146 0h10" stroke="#ff665e" stroke-width="3"/>
+  </g>
+</svg>

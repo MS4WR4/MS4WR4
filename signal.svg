@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="32" viewBox="0 0 1000 32">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse { animation: packet 5s linear infinite; }
+      .prompt { animation: light 5s ease-in-out infinite; }
+    }
+    @keyframes packet { from { stroke-dashoffset: 86; } to { stroke-dashoffset: -514; } }
+    @keyframes light { 0%, 74%, 100% { opacity: .68; } 85%, 90% { opacity: 1; } }
+  </style>
+  <defs>
+    <path id="trace" d="M0 16H324l10-10h49l10 10h74"/>
+    <g id="circuit" fill="none" stroke-width="2">
+      <use href="#trace" stroke="#cc3434" opacity=".36"/>
+      <use href="#trace" class="pulse" stroke="#ff3636" stroke-dasharray="3 4 8 5 28 552" stroke-dashoffset="-330"/>
+      <circle cx="467" cy="16" r="3" fill="#ff3636"/>
+    </g>
+  </defs>
+  <use href="#circuit"/>
+  <use href="#circuit" transform="translate(1000 0) scale(-1 1)"/>
+  <path class="prompt" d="m486 7 9 9-9 9m12 0h15" fill="none" stroke="#ff3636" stroke-width="4"/>
+</svg>
